@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>K-SMART | Citizen Portal</title>
+
+    <!-- CSS FILES -->
+    <link href="/static/css/bootstrap.min.css" rel="stylesheet">
+    <link href="/static/css/bootstrap-icons.css" rel="stylesheet">
+    <link href="/static/css/templatemo-kind-heart-charity.css" rel="stylesheet">
+    <link href="/static/css/ksmart-modern.css" rel="stylesheet">
+</head>
+<body id="top">
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg ksmart-navbar sticky-top">
+        <div class="container">
+            <a class="navbar-brand ksmart-brand" href="/temp/user/">
+                <svg class="ksmart-logo-svg" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <rect x="3" y="4" width="9" height="32" rx="2.5" fill="#0c2d57"/>
+                    <path d="M13 20L27.5 4.5H36.5L21 20L36.5 35.5H27.5L13 20Z" fill="#1a65d6"/>
+                    <path d="M13 20L24 9L19 20L24 31L13 20Z" fill="#38bdf8" opacity="0.85"/>
+                </svg>
+                <span>K-SMART</span>
+                <span class="ksmart-brand-divider d-none d-sm-inline-block"></span>
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="/temp/user/">Home</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#services" id="userServicesMenu" role="button" data-bs-toggle="dropdown" aria-expanded="false">Services</a>
+                        <ul class="dropdown-menu dropdown-menu-light" aria-labelledby="userServicesMenu">
+                            <li><a class="dropdown-item" href="/temp/birth">Birth Registration</a></li>
+                            <li><a class="dropdown-item" href="/temp/marriage">Marriage Registration</a></li>
+                            <li><a class="dropdown-item" href="/temp/death">Death Registration</a></li>
+                            <li><a class="dropdown-item" href="https://selfregistration.sandbox.cowin.gov.in/">Vaccination Certificate</a></li>
+                            <li><a class="dropdown-item" href="/certificate/post_incomecertificate">Income Certificate</a></li>
+                            <li><a class="dropdown-item" href="/certificate/post_castecertificate">Caste Certificate</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/notification/user_viewww/">Notification</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="userComplaintsMenu" role="button" data-bs-toggle="dropdown" aria-expanded="false">Complaints</a>
+                        <ul class="dropdown-menu dropdown-menu-light" aria-labelledby="userComplaintsMenu">
+                            <li><a class="dropdown-item" href="/complaint/post_complaint/">Post Complaint</a></li>
+                            <li><a class="dropdown-item" href="/complaint/view_reply_user">View Reply</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="userStatusMenu" role="button" data-bs-toggle="dropdown" aria-expanded="false">Status</a>
+                        <ul class="dropdown-menu dropdown-menu-light" aria-labelledby="userStatusMenu">
+                            <li><a class="dropdown-item" href="/certificate/view_birthstatus/">Birth Certificate</a></li>
+                            <li><a class="dropdown-item" href="/certificate/view_marriagestatus/">Marriage Certificate</a></li>
+                            <li><a class="dropdown-item" href="/certificate/view_deathstatus/">Death Certificate</a></li>
+                            <li><a class="dropdown-item" href="/certificate/view_incomestatus/">Income Certificate</a></li>
+                            <li><a class="dropdown-item" href="/certificate/view_castestatus/">Caste Certificate</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item ms-lg-2">
+                        <a class="nav-link ksmart-nav-login" href="/temp/public/">LogOut</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Banner -->
+        <section class="ksmart-hero">
+            <div class="ksmart-hero-bg" style="background-image: url('/static/images/ksmart-hero-building.jpg');"></div>
+            <div class="ksmart-hero-overlay"></div>
+            <div class="container">
+                <div class="ksmart-hero-content">
+                    <h1 class="ksmart-hero-title">
+                        Your Gateway to<br>
+                        <span class="ksmart-accent">Smart Services.</span>
+                    </h1>
+                    <p class="ksmart-hero-subtitle">
+                        Apply for certificates, track application status, submit complaints and stay updated &mdash; all in one place.
+                    </p>
+                    <div class="d-flex flex-wrap gap-3">
+                        <a href="#services" class="ksmart-btn-primary">
+                            Explore Services <i class="bi bi-arrow-right"></i>
+                        </a>
+                        <a href="/certificate/view_birthstatus/" class="ksmart-btn-outline">
+                            <i class="bi bi-search"></i> Track Application
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Latest Notifications Bar -->
+        <section class="ksmart-announcement-wrap">
+            <div class="container">
+                <div class="ksmart-announcement-bar">
+                    <div class="ksmart-announcement-left">
+                        <a href="/notification/user_viewww/" class="ksmart-announcement-badge">
+                            <i class="bi bi-megaphone-fill text-primary"></i>
+                            <span>Latest Notifications</span>
+                        </a>
+                        <span class="ksmart-announcement-divider d-none d-md-inline-block"></span>
+                        <p class="ksmart-announcement-text">Welcome to the K-SMART Citizen Portal &mdash; check your latest updates and certificate status.</p>
+                    </div>
+                    <a href="/notification/user_viewww/" class="ksmart-view-all">
+                        View All <i class="bi bi-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Child Page Content -->
+        <section class="py-2">
+            <div class="container">
+                {% block base %}{% endblock %}
+            </div>
+        </section>
+
+        <!-- Quick Access Grid -->
+        <section id="services" class="pb-2">
+            <div class="container">
+                <h2 class="ksmart-section-heading">Quick Access</h2>
+                <div class="row g-3 row-cols-2 row-cols-md-3 row-cols-lg-6">
+                    <div class="col">
+                        <a href="/temp/birth" class="ksmart-quick-card">
+                            <span class="ksmart-icon-badge ksmart-badge-blue">
+                                <i class="bi bi-file-earmark-text-fill"></i>
+                            </span>
+                            <div class="ksmart-quick-title">Birth</div>
+                            <p class="ksmart-quick-desc">Birth registration</p>
+                        </a>
+                    </div>
+                    <div class="col">
+                        <a href="/temp/marriage" class="ksmart-quick-card">
+                            <span class="ksmart-icon-badge ksmart-badge-green">
+                                <i class="bi bi-hearts"></i>
+                            </span>
+                            <div class="ksmart-quick-title">Marriage</div>
+                            <p class="ksmart-quick-desc">Marriage registration</p>
+                        </a>
+                    </div>
+                    <div class="col">
+                        <a href="/temp/death" class="ksmart-quick-card">
+                            <span class="ksmart-icon-badge ksmart-badge-purple">
+                                <i class="bi bi-journal-text"></i>
+                            </span>
+                            <div class="ksmart-quick-title">Death</div>
+                            <p class="ksmart-quick-desc">Death registration</p>
+                        </a>
+                    </div>
+                    <div class="col">
+                        <a href="/certificate/post_incomecertificate" class="ksmart-quick-card">
+                            <span class="ksmart-icon-badge ksmart-badge-teal">
+                                <i class="bi bi-cash-coin"></i>
+                            </span>
+                            <div class="ksmart-quick-title">Income</div>
+                            <p class="ksmart-quick-desc">Income certificate</p>
+                        </a>
+                    </div>
+                    <div class="col">
+                        <a href="/certificate/post_castecertificate" class="ksmart-quick-card">
+                            <span class="ksmart-icon-badge ksmart-badge-sky">
+                                <i class="bi bi-card-checklist"></i>
+                            </span>
+                            <div class="ksmart-quick-title">Caste</div>
+                            <p class="ksmart-quick-desc">Caste certificate</p>
+                        </a>
+                    </div>
+                    <div class="col">
+                        <a href="/complaint/post_complaint/" class="ksmart-quick-card">
+                            <span class="ksmart-icon-badge ksmart-badge-orange">
+                                <i class="bi bi-exclamation-circle-fill"></i>
+                            </span>
+                            <div class="ksmart-quick-title">Complaints</div>
+                            <p class="ksmart-quick-desc">Register a complaint</p>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Bottom Feature Banner -->
+        <section id="features">
+            <div class="container">
+                <div class="ksmart-bottom-banner">
+                    <div class="ksmart-bottom-banner-bg" style="background-image: url('/static/images/ksmart-banner-illustration.jpg');"></div>
+                    <div class="ksmart-bottom-banner-overlay"></div>
+                    <div class="ksmart-bottom-banner-content">
+                        <h2>A smarter way to connect with your local government</h2>
+                        <p>Access services, track progress and stay informed &mdash; anytime, anywhere.</p>
+                        <a href="/notification/user_viewww/" class="ksmart-btn-primary">
+                            View Notifications <i class="bi bi-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Feedback Section -->
+        <section id="feedback" class="py-5">
+            <div class="container">
+                <div class="row g-4 align-items-center">
+                    <div class="col-lg-5">
+                        <h2 class="ksmart-section-heading mb-3">Share your feedback</h2>
+                        <p class="text-muted mb-4">Your feedback helps us improve local self-government digital services across Kerala.</p>
+                    </div>
+
+                    <div class="col-lg-7">
+                        <form class="custom-form contact-form" action="#" method="post" role="form">
+                            {% csrf_token %}
+                            <h5 class="mb-3">Citizen Feedback Form</h5>
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <input type="text" name="first-name" id="first-name" class="form-control" placeholder="First Name" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <input type="text" name="last-name" id="last-name" class="form-control" placeholder="Last Name" required>
+                                </div>
+                                <div class="col-12">
+                                    <input type="email" name="email" id="email" pattern="[^ @]*@[^ @]*" class="form-control" placeholder="Email Address" required>
+                                </div>
+                                <div class="col-12">
+                                    <label class="form-label fw-semibold me-3">Do you satisfy with our service?</label>
+                                    <div class="form-check form-check-inline">
+                                        <input class="form-check-input" type="radio" name="satisfy" id="satisfyYes" value="yes" checked>
+                                        <label class="form-check-label" for="satisfyYes">Yes</label>
+                                    </div>
+                                    <div class="form-check form-check-inline">
+                                        <input class="form-check-input" type="radio" name="satisfy" id="satisfyNo" value="no">
+                                        <label class="form-check-label" for="satisfyNo">No</label>
+                                    </div>
+                                </div>
+                                <div class="col-12">
+                                    <textarea name="message" rows="4" class="form-control" id="message" placeholder="Write your Suggestions:"></textarea>
+                                </div>
+                                <div class="col-12">
+                                    <button type="submit" class="btn ksmart-btn-primary px-4">Send Feedback</button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="ksmart-footer">
+        <div class="container d-flex flex-wrap justify-content-between align-items-center gap-3">
+            <div>
+                <strong class="ksmart-serif text-white">K-SMART</strong>
+                <span class="ms-2 small opacity-75">Official Web Portal Of Kerala Local Government</span>
+            </div>
+            <div class="small opacity-75">
+                &copy; 2026 K-SMART &bull; All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- JAVASCRIPT FILES -->
+    <script src="/static/js/jquery.min.js"></script>
+    <script src="/static/js/bootstrap.min.js"></script>
+    <script src="/static/js/custom.js"></script>
+</body>
+</html>
