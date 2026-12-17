@@ -1,0 +1,26 @@
+{% extends 'temp/user.html' %}
+{% block base %}
+<!DOCTYPE html>
+<html>
+<head>
+	<title></title>
+</head>
+<body>
+	<center>
+		<form method="post">
+			<table width="200" border="1" class="table table-bordered table-striped">
+				<tr>
+					<td>category</td>
+				</tr>
+                {% for i in x %}
+				<tr>
+					<td>{{ i.category }}</td>
+				</tr>
+                {% endfor %}
+
+			</table>
+		</form>
+	</center>
+</body>
+</html>
+{% endblock %}

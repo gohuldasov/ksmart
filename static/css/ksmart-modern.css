@@ -1,0 +1,509 @@
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:wght@700;900&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+
+:root {
+  --ksmart-navy: #0c2d57;
+  --ksmart-navy-dark: #082040;
+  --ksmart-blue: #1a65d6;
+  --ksmart-blue-soft: #e8f1fc;
+  --ksmart-bg: #f5f8fd;
+  --ksmart-surface: #ffffff;
+  --ksmart-border: #e2ebf6;
+  --ksmart-text: #18283e;
+  --ksmart-muted: #52647d;
+  --ksmart-shadow: 0 10px 30px rgba(12, 45, 87, 0.07);
+  --ksmart-shadow-hover: 0 16px 36px rgba(12, 45, 87, 0.12);
+  --primary-color: #0c2d57;
+  --secondary-color: #1a65d6;
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  background-color: var(--ksmart-bg);
+  color: var(--ksmart-text);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, .ksmart-serif {
+  font-family: 'Merriweather', Georgia, 'Times New Roman', serif;
+  color: var(--ksmart-navy);
+}
+
+/* Header & Navbar */
+.site-header {
+  display: none !important;
+}
+
+.navbar.ksmart-navbar,
+.navbar.bg-light {
+  background-color: #ffffff !important;
+  border-bottom: 1px solid var(--ksmart-border);
+  box-shadow: 0 2px 14px rgba(12, 45, 87, 0.04) !important;
+  padding-top: 0.75rem;
+  padding-bottom: 0.75rem;
+}
+
+.ksmart-brand,
+.navbar-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-family: 'Merriweather', Georgia, serif;
+  font-weight: 900;
+  font-size: 1.35rem;
+  color: var(--ksmart-navy) !important;
+  letter-spacing: 0.02em;
+  text-decoration: none;
+}
+
+.ksmart-brand-divider {
+  display: inline-block;
+  width: 1px;
+  height: 22px;
+  background-color: #d6e2f0;
+  margin: 0 4px 0 8px;
+}
+
+.ksmart-logo-svg {
+  width: 34px;
+  height: 34px;
+  flex-shrink: 0;
+}
+
+.navbar-nav .nav-link {
+  color: var(--ksmart-text) !important;
+  font-weight: 500;
+  font-size: 0.94rem;
+  padding: 0.48rem 1.05rem !important;
+  border-radius: 999px;
+  transition: all 0.2s ease;
+}
+
+.navbar-nav .nav-link:hover {
+  color: var(--ksmart-blue) !important;
+  background-color: var(--ksmart-blue-soft);
+}
+
+.navbar-nav .nav-link.active,
+.navbar-nav .nav-link.ksmart-nav-pill {
+  background-color: var(--ksmart-navy) !important;
+  color: #ffffff !important;
+  font-weight: 600;
+}
+
+.navbar-nav .nav-link.custom-btn,
+.ksmart-nav-login {
+  background-color: var(--ksmart-navy) !important;
+  color: #ffffff !important;
+  border: 1.5px solid var(--ksmart-navy) !important;
+  border-radius: 999px !important;
+  padding: 0.45rem 1.25rem !important;
+  font-weight: 600 !important;
+}
+
+.navbar-nav .nav-link.custom-btn:hover,
+.ksmart-nav-login:hover {
+  background-color: var(--ksmart-blue) !important;
+  border-color: var(--ksmart-blue) !important;
+  color: #ffffff !important;
+}
+
+/* Hero Section */
+.ksmart-hero {
+  position: relative;
+  background: linear-gradient(90deg, #e7f0fc 0%, #eff5fd 38%, #d9e8fa 100%);
+  overflow: hidden;
+  min-height: 410px;
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid var(--ksmart-border);
+}
+
+.ksmart-hero-bg {
+  position: absolute;
+  inset: 0;
+  background-position: right center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  z-index: 1;
+}
+
+.ksmart-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg,
+    rgba(235, 243, 253, 0.98) 0%,
+    rgba(235, 243, 253, 0.94) 36%,
+    rgba(235, 243, 253, 0.55) 58%,
+    rgba(235, 243, 253, 0.05) 100%);
+  z-index: 2;
+}
+
+.ksmart-hero-content {
+  position: relative;
+  z-index: 3;
+  padding: 3.5rem 0;
+  max-width: 560px;
+}
+
+.ksmart-hero-title {
+  font-family: 'Merriweather', Georgia, serif;
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 900;
+  line-height: 1.18;
+  color: var(--ksmart-navy);
+  margin-bottom: 1rem;
+}
+
+.ksmart-hero-title .ksmart-accent {
+  color: var(--ksmart-blue);
+}
+
+.ksmart-hero-subtitle {
+  font-size: 1.05rem;
+  line-height: 1.6;
+  color: var(--ksmart-muted);
+  margin-bottom: 1.75rem;
+}
+
+.ksmart-btn-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background-color: var(--ksmart-navy);
+  color: #ffffff !important;
+  border: 1.5px solid var(--ksmart-navy);
+  border-radius: 999px;
+  padding: 0.72rem 1.5rem;
+  font-weight: 600;
+  font-size: 0.95rem;
+  text-decoration: none;
+  transition: all 0.2s ease;
+  box-shadow: 0 6px 18px rgba(12, 45, 87, 0.18);
+}
+
+.ksmart-btn-primary:hover {
+  background-color: var(--ksmart-blue);
+  border-color: var(--ksmart-blue);
+  transform: translateY(-1px);
+}
+
+.ksmart-btn-outline {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background-color: rgba(255, 255, 255, 0.92);
+  color: var(--ksmart-navy) !important;
+  border: 1.5px solid #b9cbe2;
+  border-radius: 999px;
+  padding: 0.72rem 1.5rem;
+  font-weight: 600;
+  font-size: 0.95rem;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.ksmart-btn-outline:hover {
+  border-color: var(--ksmart-navy);
+  background-color: #ffffff;
+  transform: translateY(-1px);
+}
+
+/* Announcement Bar */
+.ksmart-announcement-wrap {
+  margin-top: 1.35rem;
+  margin-bottom: 2rem;
+}
+
+.ksmart-announcement-bar {
+  background: #ffffff;
+  border: 1px solid var(--ksmart-border);
+  border-radius: 14px;
+  padding: 0.85rem 1.25rem;
+  box-shadow: 0 4px 18px rgba(12, 45, 87, 0.05);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.ksmart-announcement-left {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  flex-wrap: wrap;
+}
+
+.ksmart-announcement-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: var(--ksmart-navy);
+  font-weight: 700;
+  font-size: 0.92rem;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.ksmart-announcement-divider {
+  width: 1px;
+  height: 20px;
+  background: #dce6f2;
+}
+
+.ksmart-announcement-text {
+  color: var(--ksmart-text);
+  font-size: 0.94rem;
+  margin: 0;
+}
+
+.ksmart-view-all {
+  color: var(--ksmart-navy);
+  font-weight: 600;
+  font-size: 0.9rem;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.ksmart-view-all:hover {
+  color: var(--ksmart-blue);
+}
+
+/* Quick Access Grid */
+.ksmart-section-heading {
+  font-family: 'Merriweather', Georgia, serif;
+  font-size: 1.45rem;
+  font-weight: 700;
+  color: var(--ksmart-navy);
+  margin-bottom: 1.15rem;
+}
+
+.ksmart-quick-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  background: #ffffff;
+  border: 1px solid var(--ksmart-border);
+  border-radius: 16px;
+  padding: 1.5rem 1rem;
+  height: 100%;
+  text-decoration: none;
+  box-shadow: var(--ksmart-shadow);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.ksmart-quick-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--ksmart-shadow-hover);
+  border-color: #bfd5f2;
+}
+
+.ksmart-icon-badge {
+  width: 54px;
+  height: 54px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.4rem;
+  margin-bottom: 0.9rem;
+}
+
+.ksmart-badge-blue { background: #e6f0ff; color: #1d64d8; }
+.ksmart-badge-green { background: #e3f7eb; color: #1f9d55; }
+.ksmart-badge-purple { background: #efe9fe; color: #6d3fd4; }
+.ksmart-badge-orange { background: #fff0e2; color: #e87722; }
+.ksmart-badge-teal { background: #e0f6f8; color: #1390a5; }
+.ksmart-badge-sky { background: #e8f1ff; color: #3b82f6; }
+
+.ksmart-quick-title {
+  font-weight: 700;
+  font-size: 1rem;
+  color: var(--ksmart-navy);
+  margin-bottom: 0.25rem;
+}
+
+.ksmart-quick-desc {
+  font-size: 0.83rem;
+  color: var(--ksmart-muted);
+  margin: 0;
+}
+
+/* Bottom Banner */
+.ksmart-bottom-banner {
+  position: relative;
+  background: linear-gradient(120deg, #e7f0fc 0%, #eef5fe 55%, #dcebfa 100%);
+  border: 1px solid #d5e4f7;
+  border-radius: 20px;
+  overflow: hidden;
+  padding: 2.5rem 2.75rem;
+  margin: 2.5rem 0;
+  box-shadow: var(--ksmart-shadow);
+}
+
+.ksmart-bottom-banner-bg {
+  position: absolute;
+  inset: 0;
+  background-position: right bottom;
+  background-size: cover;
+  background-repeat: no-repeat;
+  opacity: 0.92;
+  z-index: 1;
+}
+
+.ksmart-bottom-banner-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(231, 240, 252, 0.97) 0%, rgba(231, 240, 252, 0.88) 48%, rgba(231, 240, 252, 0.1) 100%);
+  z-index: 2;
+}
+
+.ksmart-bottom-banner-content {
+  position: relative;
+  z-index: 3;
+  max-width: 520px;
+}
+
+.ksmart-bottom-banner h2 {
+  font-family: 'Merriweather', Georgia, serif;
+  font-size: clamp(1.4rem, 2.6vw, 1.9rem);
+  font-weight: 700;
+  color: var(--ksmart-navy);
+  margin-bottom: 0.65rem;
+}
+
+.ksmart-bottom-banner p {
+  color: var(--ksmart-muted);
+  margin-bottom: 1.35rem;
+}
+
+/* Global Inner-Page Cards, Forms, Tables, Buttons */
+.section-padding {
+  padding-top: 56px;
+  padding-bottom: 56px;
+}
+
+.custom-form,
+.subscribe-form,
+.contact-form {
+  background: #ffffff !important;
+  border: 1px solid var(--ksmart-border);
+  border-radius: 18px !important;
+  padding: 2rem !important;
+  box-shadow: var(--ksmart-shadow);
+}
+
+.custom-form h5,
+.subscribe-form h5 {
+  font-family: 'Merriweather', Georgia, serif;
+  color: var(--ksmart-navy);
+  font-weight: 700;
+}
+
+.custom-form .form-control,
+.subscribe-form .form-control,
+.form-control,
+.form-select {
+  border: 1px solid #d5e1f0 !important;
+  border-radius: 10px !important;
+  background-color: #f9fbff !important;
+  color: var(--ksmart-text) !important;
+  padding: 0.65rem 0.95rem;
+}
+
+.custom-form .form-control:focus,
+.subscribe-form .form-control:focus,
+.form-control:focus,
+.form-select:focus {
+  border-color: var(--ksmart-blue) !important;
+  background-color: #ffffff !important;
+  box-shadow: 0 0 0 3px rgba(26, 101, 214, 0.14) !important;
+}
+
+.custom-form button[type="submit"],
+.subscribe-form button[type="submit"],
+.custom-btn,
+.btn-primary {
+  background-color: var(--ksmart-navy) !important;
+  border-color: var(--ksmart-navy) !important;
+  color: #ffffff !important;
+  border-radius: 999px !important;
+  font-weight: 600 !important;
+  transition: all 0.2s ease;
+}
+
+.custom-form button[type="submit"]:hover,
+.subscribe-form button[type="submit"]:hover,
+.custom-btn:hover,
+.btn-primary:hover {
+  background-color: var(--ksmart-blue) !important;
+  border-color: var(--ksmart-blue) !important;
+}
+
+.custom-border-btn {
+  background-color: #ffffff !important;
+  color: var(--ksmart-navy) !important;
+  border: 1.5px solid var(--ksmart-navy) !important;
+}
+
+.custom-border-btn:hover {
+  background-color: var(--ksmart-navy) !important;
+  color: #ffffff !important;
+}
+
+/* Tables across admin / authority / user views */
+.ksmart-table-card,
+table.table {
+  background: #ffffff;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid var(--ksmart-border);
+  box-shadow: 0 4px 20px rgba(12, 45, 87, 0.05);
+}
+
+table.table thead th,
+table th {
+  background-color: var(--ksmart-navy) !important;
+  color: #ffffff !important;
+  font-weight: 600;
+  font-size: 0.88rem;
+  border-color: rgba(255, 255, 255, 0.12) !important;
+  padding: 0.85rem 1rem !important;
+}
+
+table.table td,
+table td {
+  vertical-align: middle;
+  padding: 0.78rem 1rem !important;
+  border-color: var(--ksmart-border) !important;
+  color: var(--ksmart-text);
+}
+
+/* Footer */
+.ksmart-footer,
+.site-footer {
+  background-color: var(--ksmart-navy) !important;
+  color: #dce7f7 !important;
+  padding: 2.5rem 0 1.5rem !important;
+  margin-top: 3rem;
+}
+
+.ksmart-footer a,
+.site-footer a {
+  color: #cfe1fb !important;
+  text-decoration: none;
+}
+
+.ksmart-footer a:hover,
+.site-footer a:hover {
+  color: #ffffff !important;
+  text-decoration: underline;
+}
+
+.site-footer-bottom {
+  background-color: var(--ksmart-navy-dark) !important;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <script src="https://code.jquery.com/jquery-3.3.1.min.js"></script>
+</head>
+<body>
+<table>
+    <tr>
+        <td>Name</td>
+        <td><input type="text" name="name" id="name" onchange="showrec()"></td>
+    </tr>
+    <tr>
+        <td>Course Id</td>
+        <td><input type="text" name="place" id="place"></td>
+    </tr>
+
+
+</table>
+
+<script>
+
+        function showrec() {
+            var nm = document.getElementById("name").value;
+
+            $.ajax({
+                url: '/getdata/',
+                data: {
+                    'nm': nm,
+                },
+                dataType: 'json',
+                success: function (data) {
+                    document.getElementById("place").value=data.course;
+                }
+            });
+
+        }
+</script>
+
+</body>
+</html>

@@ -1,0 +1,95 @@
+{% extends 'temp/authoritydemo.html' %}
+{% block base %}
+<!DOCTYPE html>
+<html>
+<head>
+	<title></title>
+<style>
+        .tbl-container{
+            max-width: fit-content;
+            max-height: fit-content;
+        }
+        .tbl-fixed{
+            overflow-x: scroll;
+            overflow-y: scroll;
+            height: fit-content;
+            max-height: 70vh;
+            margin-top: 40px;
+        }
+        table th{
+            position: sticky;
+            top: 0px;
+            text-align: center;
+        }
+        table td{
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+<div class="container tbl-container">
+    <div class="row tbl-fixed">
+	<center>
+		<form method="post">
+			<table width="200" border="1" class="table table-bordered table-striped">
+				<tr>
+					<th>Name</th>
+                    <th>Gender</th>
+                    <th>Age</th>
+                    <th>FATHER_Mother_NAME</th>
+                    <th>Address</th>
+                    <th>Pincode</th>
+                    <th>LocalBody</th>
+                    <th>Village</th>
+                    <th>Taluk</th>
+                    <th>District</th>
+                    <th>Adharno.</th>
+                    <th>Idproof</th>
+                    <th>photo</th>
+                    <th>Incomeproof</th>
+                    <th>RationCard</th>
+                    <th>Landtax</th>
+                    <th>salaryCertificate</th>
+                    <th>Email</th>
+                    <th>status</th>
+                    <th></th>
+                    <th></th>
+                    <th>payment</th>
+                    <th>Upload</th>
+				</tr>
+                {% for i in x %}
+				<tr>
+                    <td>{{ i.name }}</td>
+                    <td>{{ i.gender }}</td>
+                    <td>{{ i.age }}</td>
+                    <td>{{ i.fatherormother_name }}</td>
+                    <td>{{ i.address }}</td>
+                    <td>{{ i.pincode }}</td>
+                    <td>{{ i.localbody }}</td>
+                    <td>{{ i.village }}</td>
+                    <td>{{ i.taluk }}</td>
+                    <td>{{ i.district }}</td>
+                    <td>{{ i.adharno }}</td>
+                    <td><a href="/static/{{ i.id_proof }}"><img src="/static/{{ i.id_proof }}" width="50" height="50"></a> </td>
+                    <td><a href="/static/{{ i.photo }}"><img src="/static/{{ i.photo }}" width="50" height="50"></a> </td>
+                    <td><a href="/static/{{ i.income_proof }}"><img src="/static/{{ i.income_proof }}" width="50" height="50"></a> </td>
+                    <td><a href="/static/{{ i.rationcard }}"><img src="/static/{{ i.rationcard }}" width="50" height="50"></a> </td>
+                    <td><a href="/static/{{ i.landtax }}"><img src="/static/{{ i.landtax }}" width="50" height="50"></a> </td>
+                    <td><a href="/static/{{ i.salarycertificate }}"><img src="/static/{{ i.salarycertificate }}" width="50" height="50"></a> </td>
+                    <td>{{ i.email }}</td>
+                    <td>{{ i.status }}</td>
+                    <td><a href="/certificate/apprvi/{{ i.income_id }}" class="btn btn-success">Approve</a> </td>
+                    <td><a href="/certificate/rejecti/{{ i.income_id}}" class="btn btn-danger">Reject</a></td>
+                    <td>{{ i.pay_status }}</td>
+                    <td><a href="/certificate/upload_incomecertificate/{{ i.income_id }}" class="btn btn-success">Upload</a> </td>
+				</tr>
+                {% endfor %}
+
+			</table>
+		</form>
+	</center>
+    </div>
+</div>
+</body>
+</html>
+{% endblock %}

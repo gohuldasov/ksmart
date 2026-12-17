@@ -1,0 +1,151 @@
+{% extends 'temp/certificateform.html' %}
+{% block base %}
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+
+        <meta name="description" content="">
+        <meta name="author" content="">
+
+        <title>Kind Heart Charity - Free Bootstrap 5.2.2 CSS Template</title>
+
+        <!-- CSS FILES -->
+        <link href="/static/css/bootstrap.min.css" rel="stylesheet">
+
+        <link href="/static/css/bootstrap-icons.css" rel="stylesheet">
+
+        <link href="/static/css/templatemo-kind-heart-charity.css" rel="stylesheet">
+
+
+</head>
+
+<body>
+<section class="news-section section-padding" id="section_5">
+                <div class="container">
+                    <div class="col-lg-4 col-12 mx-auto">
+                        <center>
+                        <h2>Birth Registration</h2>
+                        <form class="custom-form subscribe-form" method="post" enctype="multipart/form-data">
+                            {% csrf_token %}
+                            <table width="200" border="0">
+                                <tr>
+                                    <td>Name
+                                    </td>
+                                    <td><input type="text" name="name" id="name" required="">
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>Gender</td>
+                                    <td><input type="radio" name="gen" value="male" >Male
+                                        <input type="radio" name="gen" value="female" >Female
+                                        <input type="radio" name="gen" value="other" >Other
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>DOB</td>
+                                    <td><input type="date" name="dob" id="dob" placeholder="DD-MM-YY" required=""></td>
+                                </tr>
+                                <tr>
+                                    <td>Place of birth</td>
+                                    <td><input type="text" name="place" id="placeofbirth" placeholder="place of birth" required=""></td>
+                                </tr>
+                                <tr>
+                                    <td>Name of mother</td>
+                                    <td><input type="text" name="nameofmother" required="">
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>Name of Father</td>
+                                    <td><input type="text" name="nameoffather" required="">
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>District</td>
+                                    <td>
+                                        <select name="district" id=district required="">
+                                            <option value="Thiruvanathapuram">Thiruvanathapuram</option>
+                                            <option value="Kollam">Kollam</option>
+                                            <option value="Pathanamthitta">Pathanamthitta</option>
+                                            <option value="Alapuzha">Alapuzha</option>
+                                            <option value="kottayam">kottayam</option>
+                                            <option value="Idukki">Idukki</option>
+                                            <option value="Eranakulam">Eranakulam</option>
+                                            <option value="Thrissur">Thrissur</option>
+                                            <option value="Palakkad">Palakkad</option>
+                                            <option value="Malappuram">Malappuram</option>
+                                            <option value="Kozhikode">Kozhikode</option>
+                                            <option value="Wayanad">Wayanad</option>
+                                            <option value="Kannur">Kannur</option>
+                                            <option value="kasaragod">Kasaragod</option>
+                                        </select>
+                                    </td>
+                                </tr>
+{#                                <tr>#}
+{#                                    <td>hospitalcertificate</td>#}
+{#                                    <td><input type="file" name="hospitalcertificate" required=""></td>#}
+{#                                </tr>#}
+
+                                <tr>
+                                    <td>Address</td>
+                                    <td><input type="text" name="address" required="">
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>parents id proof</td>
+                                    <td><input type="file" name="identity" required=""></td>
+                                </tr>
+                                <tr>
+                                    <td>Local body</td>
+                                    <td><input type="text" name="localbody" required="">
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>Local body type</td>
+                                    <td><input type="text" name="localbodytype" required="">
+                                    </td>
+                                </tr>
+                                  <tr>
+                                    <td>Hospital certificate</td>
+                                    <td><input type="file" name="br" required="">
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>Email</td>
+                                    <td><input type="text" name="email" required="">
+                                </tr>
+                                <tr>
+                                    <td></td>
+                                    <center>
+                                        <td><input type="submit" value="submit"></td></center>
+                                </tr>
+                                </table>
+
+
+                        </form>
+{#                             {% if msg %}#}
+{#                                <script>#}
+{#                                alert(" registerd successfuly ")#}
+{#                                </script>#}
+{#                                 {% elif pp %}#}
+{#                                  <script>#}
+{#                                alert("mail already exists ")#}
+{#                                </script>#}
+{#                            {% endif %}#}
+                        </center>
+                    </div>
+                </div>
+</section>
+
+        <script src="/static/js/jquery.min.js"></script>
+        <script src="/static/js/bootstrap.min.js"></script>
+        <script src="/static/js/jquery.sticky.js"></script>
+        <script src="/static/js/click-scroll.js"></script>
+        <script src="/static/js/counter.js"></script>
+        <script src="/static/js/custom.js"></script>
+</body>
+
+</html>
+{% endblock %}
+

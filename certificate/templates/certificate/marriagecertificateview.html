@@ -1,0 +1,110 @@
+{% extends 'temp/authoritydemo.html' %}
+{% block base %}
+<!DOCTYPE html>
+<html>
+<head>
+	<title></title>
+<style>
+        .tbl-container{
+            max-width: fit-content;
+            max-height: fit-content;
+        }
+        .tbl-fixed{
+            overflow-x: scroll;
+            overflow-y: scroll;
+            height: fit-content;
+            max-height: 70vh;
+            margin-top: 40px;
+        }
+        table th{
+            position: sticky;
+            top: 0px;
+            text-align: center;
+
+        }
+        table td{
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+<div class="container tbl-container">
+    <div class="row tbl-fixed">
+	<center>
+		<form method="post">
+			<table width="200" border="1" class="table table-bordered table-striped">
+				<tr>
+					<th>HusbandName</th>
+                    <th>WifeName</th>
+                    <th>HusbandNationality</th>
+                    <th>WifeNationality</th>
+                    <th>HusbandDob</th>
+                    <th>WifeDob</th>
+                    <th>Husbandoccupation</th>
+                    <th>Wifeoccupation</th>
+                    <th>HusbandAddress</th>
+                    <th>WifeAddress</th>
+                    <th>Husband's father</th>
+                    <th>Wife's father</th>
+                    <th>Husband's mother</th>
+                    <th>Wife's mother</th>
+                    <th>HusbandPhoto</th>
+                    <th>WifePhoto</th>
+                    <th>HusbandIdproof</th>
+                    <th>WifeIdproof</th>
+                    <th>Date of Marriage</th>
+                    <th>Marriage Photo</th>
+                    <th>District</th>
+                    <th>Local Body Type</th>
+                    <th>Local Body </th>
+                    <th>Email</th>
+                    <th>Status</th>
+                    <th></th>
+                    <th></th>
+                    <th>Payment</th>
+                    <th>type</th>
+                    <th>Upload</th>
+				</tr>
+                {% for i in x %}
+				<tr>
+                    <td>{{ i.husname }}</td>
+                    <td>{{ i.wifename }}</td>
+                    <td>{{ i.husnationality }}</td>
+                    <td>{{ i.wifenationality }}</td>
+                    <td>{{ i.husdob }}</td>
+                    <td>{{ i.wifedob }}</td>
+                    <td>{{ i.husoccupation }}</td>
+                    <td>{{ i.wifeoccupation }}</td>
+                    <td>{{ i.husaddress }}</td>
+                    <td>{{ i.wifeadress }}</td>
+                    <td>{{ i.husfather }}</td>
+                    <td>{{ i.wifefather }}</td>
+                    <td>{{ i.husmother }}</td>
+                    <td>{{ i.wifemother }}</td>
+                    <td><a href="/static/{{ i.huspic }}"><img src="/static/{{ i.huspic }}" width="50" height="50"></a> </td>
+                    <td><a href="/static/{{ i.wifepic }}"><img src="/static/{{ i.wifepic }}" width="50" height="50"></a> </td>
+                    <td><a href="/static/{{ i.husidproof }}"><img src="/static/{{ i.husidproof }}" width="50" height="50"></a> </td>
+                    <td><a href="/static/{{ i.wifeidproof }}"><img src="/static/{{ i.wifeidproof }}" width="50" height="50"></a> </td>
+                    <td>{{ i.marriagedate }}</td>
+                    <td><a href="/static/{{ i.marriagepic }}"><img src="/static/{{ i.marriagepic }}" width="50" height="50"></a> </td>
+                    <td>{{ i.district }}</td>
+                    <td>{{ i.localbodytype }}</td>
+                    <td>{{ i.localbody }}</td>
+                    <td>{{ i.email }}</td>
+                    <td>{{ i.status }}</td>
+                    <td><a href="/certificate/app/{{ i.marriage_id }}" class="btn btn-success">Approve</a> </td>
+                    <td><a href="/certificate/rej/{{ i.marriage_id }}" class="btn btn-danger">Reject</a></td>
+                    <td>{{ i.pay_status }}</td>
+                     <td>{{ i.type }}</td>
+                    <td><a href="/certificate/upload_marriagecertificate/{{ i.marriage_id }}" class="btn btn-success">Upload</a> </td>
+                </tr>
+                {% endfor %}
+
+			</table>
+		</form>
+	</center>
+    </div>
+</div>
+</body>
+</html>
+{% endblock %}

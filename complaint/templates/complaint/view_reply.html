@@ -1,0 +1,53 @@
+{% extends 'temp/certificateform.html' %}
+{% block base %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title></title>
+    <style>
+table {
+  font-family: arial, sans-serif;
+  border-collapse: collapse;
+  width: 100%;
+}
+
+td, th {
+  border: 1px solid #dddddd;
+  text-align: center;
+  padding: 8px;
+}
+
+tr:nth-child(even)
+{
+    background-color: white;
+}
+
+
+</style>
+</head>
+<body>
+<form method="POST">
+    <table width="200" border="1" class="table table-bordered table-striped">
+				<tr>
+					<th>User</th>
+					<th>Complaint</th>
+					<th>Date</th>
+					<th>Replay</th>
+					<th>Replaydate</th>
+				</tr>
+                {% for i in x %}
+				<tr>
+					<td>{{ i.user.name }}</td>
+					<td>{{ i.complaint }}</td>
+					<td>{{ i.date }}</td>
+					<td>{{ i.replay }}</td>
+					<td>{{ i.replaydate }}</td>
+				</tr>
+                {% endfor %}
+    </table>
+</form>
+
+</body>
+</html>
+{% endblock %}

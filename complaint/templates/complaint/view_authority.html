@@ -1,0 +1,63 @@
+{% extends 'temp/authoritydemo.html' %}
+{% block base %}
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+
+        <meta name="description" content="">
+        <meta name="author" content="">
+
+        <title>Kind Heart Charity - Free Bootstrap 5.2.2 CSS Template</title>
+
+        <!-- CSS FILES -->
+        <link href="/static/css/bootstrap.min.css" rel="stylesheet">
+
+        <link href="/static/css/bootstrap-icons.css" rel="stylesheet">
+
+        <link href="/static/css/templatemo-kind-heart-charity.css" rel="stylesheet">
+          <style>
+table {
+  font-family: arial, sans-serif;
+  border-collapse: collapse;
+  width: 100%;
+}
+
+td, th {
+  border: 1px solid #dddddd;
+  text-align: center;
+  padding: 8px;
+}
+
+tr:nth-child(even) {
+  background-color: white;
+}
+</style>
+    </head><body>
+	<center>
+		<form class="custom-form subscribe-form" method="post">
+			<table width="200" border="1" class="table table-bordered table-striped">
+				<tr>
+					<th>USER</th>
+					<th>COMPALINT</th>
+					<th>DATE</th>
+					<th>REPLAY</th>
+					<th>REPLAYDATE</th>
+				</tr>
+                {% for i in x %}
+				<tr>
+					<td>{{ i.user.name }}</td>
+					<td>{{ i.complaint }}</td>
+					<td>{{ i.date }}</td>
+					<td>{{ i.replay }}</td>
+					<td>{{ i.replaydate }}</td>
+				</tr>
+                {% endfor %}
+
+			</table>
+		</form>
+	</center>
+</body>
+</html>
+{% endblock %}

@@ -1,0 +1,44 @@
+{% extends 'temp/certificateform.html' %}
+{% block base %}
+<!DOCTYPE html>
+<html>
+<head>
+	<title></title>
+</head>
+<body>
+	<center>
+		<form method="post">
+			<table width="200" border="1" class="table table-bordered table-striped">
+				<tr>
+					<th>HusbandName</th>
+                    <th>WifeName</th>
+                    <th>Date of Marriage</th>
+                    <th>District</th>
+                    <th>Local Body Type</th>
+                    <th>Local Body </th>
+                    <th>Status</th>
+                    <th>Payment</th>
+                    <th>Certificate</th>
+				</tr>
+                {% for i in x %}
+				<tr>
+                    <td>{{ i.husname }}</td>
+                    <td>{{ i.wifename }}</td>
+                    <td>{{ i.marriagedate }}</td>
+                    <td>{{ i.district }}</td>
+                    <td>{{ i.localbodytype }}</td>
+                    <td>{{ i.localbody }}</td>
+                    <td>{{ i.status }}</td>
+                    {% if i.status == 'Approved'%}
+                        <td><a href="/payment/post_marriagepayment/{{ i.marriage_id }}">Payment</a> </td>
+                        <td><a href="/static/{{ i.uploadcertificate }}">Download</a></td>
+                {% endif %}
+                </tr>
+                {% endfor %}
+
+			</table>
+		</form>
+	</center>
+</body>
+</html>
+{% endblock %}

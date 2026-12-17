@@ -1,0 +1,156 @@
+{% extends 'temp/certificateform.html' %}
+{% block base %}
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+
+        <meta name="description" content="">
+        <meta name="author" content="">
+
+        <title>Kind Heart Charity - Free Bootstrap 5.2.2 CSS Template</title>
+
+        <!-- CSS FILES -->
+        <link href="/static/css/bootstrap.min.css" rel="stylesheet">
+
+        <link href="/static/css/bootstrap-icons.css" rel="stylesheet">
+
+        <link href="/static/css/templatemo-kind-heart-charity.css" rel="stylesheet">
+</head>
+<body>
+<section class="news-section section-padding" id="section_5">
+                <div class="container">
+                    <div class="col-lg-4 col-12 mx-auto">
+                        <center>
+                        <h2>Caste Certificate</h2>
+                        <form class="custom-form subscribe-form" method="post" enctype="multipart/form-data">
+                            {% csrf_token %}
+                            <table width="200" border="0">
+                                <tr>
+                                    <td>Name
+                                    </td>
+                                    <td><input type="text" name="name" required="">
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>Gender</td>
+                                    <td><input type="radio" name="gen" value="male">Male
+                                        <input type="radio" name="gen" value="female">Female
+                                        <input type="radio" name="gen" value="other">Other
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>Age</td>
+                                    <td><input type="text" name="age" required=""></td>
+                                </tr>
+
+                                <tr>
+                                    <td>Name of Father/mother</td>
+                                    <td><input type="text" name="nameoffather_mother" required="">
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>Address</td>
+                                    <td><input type="text" name="address" required="">
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>Religion</td>
+                                    <td><input type="text" name="religeon" required=""></td>
+                                </tr>
+                                <tr>
+                                    <td>Caste</td>
+                                    <td><input type="text" name="caste" required=""></td>
+                                </tr>
+                                <tr>
+                                    <td>Pincode</td>
+                                    <td><input type="text" name="pin" required=""></td>
+                                </tr>
+                                <tr>
+                                    <td>Village</td>
+                                    <td><input type="text" name="village" required=""></td>
+                                </tr>
+                                 <tr>
+                                    <td>Local body</td>
+                                    <td><input type="text" name="localbody" required="">
+                                    </td>
+                                </tr>
+                                 <tr>
+                                    <td>Taluk</td>
+                                    <td><input type="text" name="taluk" required="">
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td>District</td>
+                                    <td>
+                                        <select name="district" id=district required="">
+                                            <option value="Thiruvanathapuram">Thiruvanathapuram</option>
+                                            <option value="Kollam">Kollam</option>
+                                            <option value="Pathanamthitta">Pathanamthitta</option>
+                                            <option value="Alapuzha">Alapuzha</option>
+                                            <option value="kottayam">kottayam</option>
+                                            <option value="Idukki">Idukki</option>
+                                            <option value="Eranakulam">Eranakulam</option>
+                                            <option value="Thrissur">Thrissur</option>
+                                            <option value="Palakkad">Palakkad</option>
+                                            <option value="Malappuram">Malappuram</option>
+                                            <option value="Kozhikode">Kozhikode</option>
+                                            <option value="Wayanad">Wayanad</option>
+                                            <option value="Kannur">Kannur</option>
+                                            <option value="kasaragod">Kasaragod</option>
+                                        </select>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>Age proof</td>
+                                    <td><input type="file" name="ageproof" required="">
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>Caste proof</td>
+                                    <td><input type="file" name="casteproof" required="">
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>Photo</td>
+                                    <td><input type="file" name="photo" required="">
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>Income certificate</td>
+                                    <td><input type="file" name="income" required="">
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>Addressproof</td>
+                                    <td><input type="file" name="addressproof" required="">
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>Email</td>
+                                    <td><input type="text" name="email" required=""> </td>
+                                </tr>
+                                <tr>
+                                    <td></td>
+                                    <center>
+                                        <td><input type="submit" value="submit"></td></center>
+                                </tr>
+                                </table>
+                        </form>
+                        </center>
+                    </div>
+                </div>
+</section>
+
+        <script src="/static/js/jquery.min.js"></script>
+        <script src="/static/js/bootstrap.min.js"></script>
+        <script src="/static/js/jquery.sticky.js"></script>
+        <script src="/static/js/click-scroll.js"></script>
+        <script src="/static/js/counter.js"></script>
+        <script src="/static/js/custom.js"></script>
+</body>
+</html>
+{% endblock %}
+
